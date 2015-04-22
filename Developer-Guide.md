@@ -64,7 +64,7 @@ The sole controller for this project is located in `app/controllers/Application.
 ## Models
 The models are in `app/models`.  Theses contain the representations of the data in the application.  The primary classes here are `Fish.java` and `Location.java`, which represent fish species and geographic regions respectively.  
 
-```insert ER diagram```
+![ER Diagram](https://github.com/wengdg/reefnexus/blob/wiki/reefnexus-er-diagram.png)
 
 ## Views
 The `app/views` directory stores the files that control what the user will directly see and interact with.  Each `*.scala.html` file represents a single page in this application.  Note that the file names begin with a capital letter; in accordance with Java coding standards, we have capitalized the first letter of the view names as these files will be compiled into Java classes.  
