@@ -28,32 +28,34 @@ Next, run `activator test` from the command line to verify that all tests pass b
 
 Once this is complete, import the project into IntelliJ IDEA or your IDE of choice.  To do this in IntelliJ IDEA, click on the **Import Project** button:
 
-```show image here```
+![Import Project](https://github.com/wengdg/reefnexus/blob/wiki/import-project-0.png)
 
 Next, navigate to the project directory and click **OK**.
 
-```show image here```
+![Select Directory](https://github.com/wengdg/reefnexus/blob/wiki/import-project-1.png)
 
 Make sure that __SBT__ is selected under __Import project from external model__, then click **Next**.
 
-```show image here```
+![External Model](https://github.com/wengdg/reefnexus/blob/wiki/import-project-2.png)
 
 Check the __Use auto-import__ checkbox in the upper left, then click **Finish**.  
+
+![Settings](https://github.com/wengdg/reefnexus/blob/wiki/import-project-3.png)
 
 # Development
 If using IntelliJ IDEA, the coding standards for this project should already be configured for you.  Otherwise, the Checkstyle rules for this project are a combination of the guidelines in [Elements of Java Style](http://www.amazon.com/Elements-Java-Style-Reference-Library/dp/0521777682/) and some supplementary rules defined [here](http://philipmjohnson.github.io/ics613s15/morea/coding-standards/reading-class-coding-standards.html).  The Checkstyle configuration file for this project is available [here](http://philipmjohnson.github.io/ics613s15/morea/coding-standards/checkstyle.xml).
 
 To run the Checkstyle tests, open IntelliJ IDEA, then open **Analyze** > **Inspect Code...**.  
 
-```image here```
+![Analyze > Inspect Code](https://github.com/wengdg/reefnexus/blob/wiki/checkstyle-0.png)
 
 Next, click **OK** in the window that appears.
 
-```image here```
+![Specify Inspection Scope](https://github.com/wengdg/reefnexus/blob/wiki/checkstyle-1.png)
 
 The results of the analysis should appear in the IDE.
 
-```image here```
+![Inspection Results](https://github.com/wengdg/reefnexus/blob/wiki/checkstyle-2.png)
 
 # Project Structure
 ## Controllers
