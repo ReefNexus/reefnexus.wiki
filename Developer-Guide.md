@@ -26,9 +26,19 @@ Next, run `activator test` from the command line to verify that all tests pass b
 [success] Total time: 34 s, completed Apr 21, 2015 12:29:23 PM
 ```
 
-Once this is complete, import the project into IntelliJ IDEA or your IDE of choice.  In IntelliJ IDEA, the process is as follows:
+Once this is complete, import the project into IntelliJ IDEA or your IDE of choice.  To do this in IntelliJ IDEA, click on the **Import Project** button:
 
 ```show image here```
+
+Next, navigate to the project directory and click **OK**.
+
+```show image here```
+
+Make sure that __SBT__ is selected under __Import project from external model__, then click **Next**.
+
+```show image here```
+
+Check the __Use auto-import__ checkbox in the upper left, then click **Finish**.  
 
 # Development
 If using IntelliJ IDEA, the coding standards for this project should already be configured for you.  Otherwise, the Checkstyle rules for this project are a combination of the guidelines in [Elements of Java Style](http://www.amazon.com/Elements-Java-Style-Reference-Library/dp/0521777682/) and some supplementary rules defined [here](http://philipmjohnson.github.io/ics613s15/morea/coding-standards/reading-class-coding-standards.html).  The Checkstyle configuration file for this project is available [here](http://philipmjohnson.github.io/ics613s15/morea/coding-standards/checkstyle.xml).
@@ -44,6 +54,28 @@ Next, click **OK** in the window that appears.
 The results of the analysis should appear in the IDE.
 
 ```image here```
+
+# Project Structure
+## Controllers
+The sole controller for this project is located in `app/controllers/Application.java`.  This handles the connections between the database and the pages shown to the user.  Each method in `Application.java` corresponds to a single page.
+
+## Models
+The models are in `app/models`.  Theses contain the representations of the data in the application.  The primary classes here are `Fish.java` and `Location.java`, which represent fish species and geographic regions respectively.  
+
+```insert ER diagram```
+
+## Views
+The `app/views` directory stores the files that control what the user will directly see and interact with.  Each `*.scala.html` file represents a single page in this application.  Note that the file names begin with a capital letter; in accordance with Java coding standards, we have capitalized the first letter of the view names as these files will be compiled into Java classes.  
+
+`app/views/bootstrap3` contains templates for form input; these were acquired from [https://github.com/ics-software-engineering/play-example-form](https://github.com/ics-software-engineering/play-example-form).
+
+`app/views/formdata` stores our backing classes.  These essentially serve as intermediaries for conveying data throughout the application.  For instance, `FishFormData.java` is roughly equivalent to the `Fish` model, but is designed to be easier to work with as all of its fields are public.
+
+## Global.java
+`Global.java` seeds the database with preliminary data.
+
+## Tests
+Our tests are currently very rudimentary and focus primarily on ensuring that pages load correctly (`test/tests/Application.java`) and that the models work properly with the database (`test/tests/ModelsTest.java`).  We hope to eventually incorporate the [FluentLenium testing framework](http://www.fluentlenium.org/) and the [Page Object pattern](https://code.google.com/p/selenium/wiki/PageObjects) into our testing for this project.
 
 # Deployment
 This application is currently deployed on Heroku at [http://www.reefnexus.com](http://www.reefnexus.com).  To make changes to the deployed application, first notify [Danny Weng](https://github.com/wengdg) to acquire permission to modify the Heroku deployment, then follow the instructions [here](https://devcenter.heroku.com/articles/git) to set up a Git remote for the Heroku site.
