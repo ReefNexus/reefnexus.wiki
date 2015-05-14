@@ -19,4 +19,4 @@ To add a fish to the database, first find the location that you saw the fish in 
 
 When you are finished, click the **Add** button to add the fish into the database.  The application will then load the Location page, which should reflect the updated fish counts.
 
-![Location After Input](https://github.com/wengdg/reefnexus/blob/wiki/user-guide-4.png)
+![Location After Input](https://github.com/ReefNexus/reefnexus/blob/master/docs/images/user-guide-4.png)
