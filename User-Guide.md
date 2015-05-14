@@ -1,7 +1,7 @@
 # Basic Use
 To use ReefNexus, navigate to [http://www.reefnexus.com/](http://www.reefnexus.com/).  The first page that appears should be the home page, with a map displaying the island of Oahu in the middle.
 
-![Home Page](https://github.com/wengdg/reefnexus/blob/wiki/user-guide-0.png)
+![Home Page](https://github.com/ReefNexus/reefnexus/blob/master/docs/images/mainpage.PNG)
 
 Click anywhere on the map; if there is data on the fish in that general area, the application will then display statistics on the fish in that region.  Alternately, you can click on the **current location** link above the map to select the region that you are in right now.  Note that you will have to allow ReefNexus to access your current location in order for the Current Location feature to work.
 
