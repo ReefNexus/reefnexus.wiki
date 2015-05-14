@@ -1,5 +1,5 @@
 # Prerequisites
-This project requires the [Java 8 JDK](https://java.com/en/download/) and the [Play framework](https://playframework.com/).  As of this writing, we have used [IntelliJ IDEA](https://www.jetbrains.com/idea/) as our IDE for this project; however, it should be possible to use other development environments to work on this project if desired.
+This project requires the [Java 8 JDK](https://java.com/en/download/), the [Play framework](https://playframework.com/), and [PostgreSQL](http://www.postgresql.org/).  As of this writing, we have used [IntelliJ IDEA](https://www.jetbrains.com/idea/) as our IDE for this project; however, it should be possible to use other development environments to work on this project if desired.
 
 ## Java 8
 Java is available for download at [https://java.com/en/download/](https://java.com/en/download/).  Make sure to select the JDK, not the JRE.  Once installed, typing in `java -version` on the command line should produce something like the following:
@@ -15,6 +15,21 @@ This application should work so long as the Java version begins with `1.8`.
 
 ## Play Framework
 The Play framework is available for download at [https://playframework.com/download](https://playframework.com/download).  Detailed instructions on how to install the Play framework are available [here](https://playframework.com/documentation/2.3.x/Installing).
+
+## PostgreSQL
+First, download PostgreSQL from [http://www.postgresql.org/download/](http://www.postgresql.org/download/).  Once PostgreSQL is configured, open pgAdmin III, expand the **PostgreSQL** server entry in the left panel, then right-click on **Databases**.  Choose the **New Database...** option from the menu that appears.
+
+![PGAdmin New Database](https://github.com/ReefNexus/reefnexus/blob/wiki/pgadmin-0.PNG)
+
+Enter _reefnexus_ for the database name and put your user name as the owner.
+
+![PGAdmin Database Setup](https://github.com/ReefNexus/reefnexus/blob/wiki/pgadmin-1.PNG)
+
+The reefnexus database used for this application should then be ready for use.
+
+![PGAdmin Database Complete](https://github.com/ReefNexus/reefnexus/blob/wiki/pgadmin-2.PNG)
+
+Note that the instructions above are for Windows machines and the process of configuring PostgreSQL may differ for other operating systems.
 
 # Installation
 To download the project files to your system, clone the repository to your system.  This can be accomplished through a GUI or executing `git clone https://github.com/wengdg/reefnexus.git` from the command line.  
