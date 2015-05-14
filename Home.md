@@ -1,5 +1,5 @@
 
-<img src="https://raw.githubusercontent.com/wengdg/reefnexus/master/docs/images/reefnexus2.jpg" width="100%">
+<img src="https://raw.githubusercontent.com/ReefNexus/reefnexus/master/public/images/reefnexus2.png" width="100%">
 
 Welcome to the Reef Nexus Wiki!
 
